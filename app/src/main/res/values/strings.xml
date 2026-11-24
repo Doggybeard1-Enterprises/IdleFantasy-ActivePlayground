@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">IdleFantasy</string>
+    <string name="nav_arena">Arena</string>
+    <string name="nav_activities">Activities</string>
+    <string name="nav_guild">Guild</string>
+    <string name="nav_vault">Vault</string>
+    <string name="assist_active_slot">Assist Active Slot</string>
+    <string name="queue_full_hint">All queue slots occupied — assist live to finish faster!</string>
+    <string name="notification_channel_name">Queue &amp; Session Alerts</string>
+    <string name="notification_channel_desc">Notifies when an IdleFantasy session completes or is accelerated by Active Assist.</string>
+</resources>

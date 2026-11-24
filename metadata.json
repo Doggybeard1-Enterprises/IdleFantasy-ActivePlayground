@@ -1,0 +1,6 @@
+{
+  "name": "IdleFantasy",
+  "description": "IdleFantasy RPG with Queue Master slots, Inn Workers, and an interactive Active Assist Engine for combat parries, weak-point strikes, gathering sweet-spots, and rhythm forging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
