@@ -23,6 +23,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.Layers
+import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material.icons.filled.Shield
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -32,9 +33,14 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -44,6 +50,7 @@ import com.example.data.local.RealmType
 import com.example.data.local.SkillProgressEntity
 import com.example.domain.GameCatalog
 import com.example.ui.IdleFantasyUiState
+import com.example.ui.components.AboutPrivacyDialog
 import com.example.ui.theme.AstralTeal
 import com.example.ui.theme.BurnishedGold
 import com.example.ui.theme.CrimsonEmber
@@ -64,10 +71,15 @@ fun GuildScreen(
     modifier: Modifier = Modifier
 ) {
     val profile = uiState.profile
+    var showPrivacyDialog by remember { mutableStateOf(false) }
     val mainlandSkills = uiState.skills.filter { it.realm == RealmType.MAINLAND }
     val elderSkills = uiState.skills.filter { it.realm == RealmType.ELDER_ISLE }
     val queueMasterCost = (profile.queueMasterLevel + 1) * 180L
     val innWorkerCost = (profile.innWorkersCount + 1) * 240L
+
+    if (showPrivacyDialog) {
+        AboutPrivacyDialog(onDismiss = { showPrivacyDialog = false })
+    }
 
     Box(
         modifier = modifier.fillMaxSize(),
@@ -270,6 +282,53 @@ fun GuildScreen(
             }
             items(elderSkills, key = { it.skillId }) { skill ->
                 SkillProgressCard(skill = skill, isElder = true)
+            }
+
+            // Privacy Policy, Data Safety & App Info Card
+            item {
+                Card(
+                    shape = RoundedCornerShape(18.dp),
+                    colors = CardDefaults.cardColors(containerColor = ObsidianSurface),
+                    border = BorderStroke(1.dp, SlateBorder)
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Icon(
+                                    imageVector = Icons.Default.PrivacyTip,
+                                    contentDescription = null,
+                                    tint = EmeraldRune,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                Spacer(Modifier.width(6.dp))
+                                Text(
+                                    text = "Privacy, Data Safety & Info",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = ParchmentWhite
+                                )
+                            }
+                            Text(
+                                text = "Local-only storage • Zero ads or tracking • Support & GPL-3.0",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MistGrey
+                            )
+                        }
+                        Spacer(Modifier.width(10.dp))
+                        OutlinedButton(
+                            onClick = { showPrivacyDialog = true },
+                            border = BorderStroke(1.dp, EmeraldRune.copy(alpha = 0.6f)),
+                            modifier = Modifier.testTag("open_privacy_dialog_button")
+                        ) {
+                            Text("View", color = EmeraldRune)
+                        }
+                    }
+                }
             }
         }
     }

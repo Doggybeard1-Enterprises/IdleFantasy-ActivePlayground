@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">IdleFantasy</string>
+    <string name="app_name">IdleFantasy-ActivePlayground</string>
     <string name="nav_arena">Arena</string>
     <string name="nav_activities">Activities</string>
     <string name="nav_guild">Guild</string>

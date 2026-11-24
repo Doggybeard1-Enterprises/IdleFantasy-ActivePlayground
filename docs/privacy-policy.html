@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — IdleFantasy-ActivePlayground</title>
+  <style>
+    :root {
+      --bg: #0c0f18;
+      --surface: #141926;
+      --border: #34405e;
+      --gold: #f5b841;
+      --emerald: #34d399;
+      --text: #f3efe6;
+      --muted: #a7b1c6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+    }
+    h1, h2 { color: var(--gold); margin-top: 1.5em; }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    .badge {
+      display: inline-block;
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--emerald);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Zero Data Collection &bull; Local-Only Storage</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App Name:</strong> IdleFantasy-ActivePlayground<br />
+      <strong>Package ID:</strong> <code>com.aistudio.idlefantasy.xkqtrm</code><br />
+      <strong>Effective Date:</strong> November 24, 2026<br />
+      <strong>Developer Contact:</strong> <a href="mailto:work.ryan.wright@gmail.com">work.ryan.wright@gmail.com</a>
+    </p>
+
+    <h2>1. Overview</h2>
+    <p>
+      IdleFantasy-ActivePlayground respects your privacy. The application is an offline-first
+      idle fantasy RPG and does <strong>not</strong> require user registration, login credentials,
+      or cloud synchronization.
+    </p>
+
+    <h2>2. Data Collection &amp; Sharing</h2>
+    <p>We do <strong>not</strong> collect, transmit, sell, or share any personal or sensitive user data:</p>
+    <ul>
+      <li><strong>No Personal Information:</strong> We do not collect names, email addresses, phone numbers, precise/coarse location, or identifiers.</li>
+      <li><strong>No Analytics or Advertising SDKs:</strong> The app contains zero ads, zero ad-mediation SDKs, and zero third-party behavioral tracking or crash telemetry libraries.</li>
+      <li><strong>No Financial Data:</strong> All in-game currency ("Gold") and items are strictly virtual and have zero real-world monetary value.</li>
+    </ul>
+
+    <h2>3. Local On-Device Storage</h2>
+    <p>
+      All game progress—including active session queues, Active Assist combos, skill levels,
+      Queue Master upgrades, Inn Workers, and vault inventory—is stored strictly on your device
+      in a local SQLite database (Android Room). Uninstalling the app or clearing app storage
+      permanently deletes this local data.
+    </p>
+
+    <h2>4. Device Permissions</h2>
+    <ul>
+      <li>
+        <strong>Notifications (<code>android.permission.POST_NOTIFICATIONS</code>, optional):</strong>
+        Requested at runtime on Android 13+ solely to display local <code>AlarmManager</code>
+        session-completion notifications when your queued idle or assisted activity finishes.
+        You may decline or revoke this permission at any time in Android system settings without
+        affecting gameplay.
+      </li>
+    </ul>
+
+    <h2>5. Target Audience &amp; Content</h2>
+    <p>
+      IdleFantasy-ActivePlayground is intended for users aged <strong>18 and older</strong> and
+      adheres to a PG-13 mild fantasy RPG content standard. It is not directed to children under 13.
+    </p>
+
+    <h2>6. Open Source Attribution</h2>
+    <p>
+      Game concepts and queue mechanics are inspired by
+      <a href="https://github.com/tristinbaker/IdleFantasy" rel="noopener noreferrer">tristinbaker/IdleFantasy</a>
+      (GPL-3.0) and re-implemented with a custom Jetpack Compose Active Assist Engine.
+    </p>
+
+    <h2>7. Changes &amp; Contact</h2>
+    <p>
+      If this Privacy Policy is updated, the revised version will be posted on this page with an
+      updated effective date. For any questions or support requests, contact
+      <a href="mailto:work.ryan.wright@gmail.com">work.ryan.wright@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>

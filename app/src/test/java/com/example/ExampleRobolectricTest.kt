@@ -49,9 +49,9 @@ class ExampleRobolectricTest {
     }
 
     @Test
-    fun `app name matches IdleFantasy`() {
+    fun `app name matches IdleFantasy-ActivePlayground`() {
         val appName = context.getString(R.string.app_name)
-        assertEquals("IdleFantasy", appName)
+        assertEquals("IdleFantasy-ActivePlayground", appName)
     }
 
     @Test
