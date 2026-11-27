@@ -1,7 +1,7 @@
 # Google Play Developer Console Submission Checklist
 **App Name:** `IdleFantasy-ActivePlayground`  
 **Package Name:** `com.aistudio.idlefantasy.xkqtrm`  
-**Updated Version:** `versionName = "1.1.0"` | `versionCode = 2`  
+**Updated Version:** `versionName = "1.2.0"` | `versionCode = 3`  
 **Support Contact:** `work.ryan.wright@gmail.com`
 
 ---
@@ -93,20 +93,21 @@
 ### C. Store Listing Graphics (Pre-Generated in `play_store_assets/`)
 - **App Icon (512 x 512 PNG):** `play_store_assets/app_icon_512x512.png`
 - **Feature Graphic (1024 x 500 PNG):** `play_store_assets/feature_graphic_1024x500.png`
-- **Phone Screenshots (need at least 2):** Capture screenshots from the Android Streaming Emulator showing:
-  1. Arena & Active Assist Combat/Timing Bar
-  2. Activities Queue Browser
-  3. Guild Upgrades & Skills
-  4. Collect Summary Dialog (Base Idle vs Active Assist Bonus)
+- **Phone Screenshots (5 ready in `play_store_assets/`):**
+  1. `play_store_assets/screenshot_1_arena_combat.png` — Arena & Active Combat Assist
+  2. `play_store_assets/screenshot_2_activities_queue.png` — Guild Activities & Queue Browser
+  3. `play_store_assets/screenshot_3_guild_upgrades.png` — Guild Upgrades & Ironman Parity
+  4. `play_store_assets/screenshot_4_skills_privacy.png` — Mainland/Elder Isle Skills & Privacy Card
+  5. `play_store_assets/screenshot_5_guild_vault.png` — Guild Vault & Inventory Management
 
 ---
 
 ## 3. App Bundle (`.aab`) & Re-Publishing
-- `versionCode` has been updated from `1` -> **`2`**, and `versionName` from `"1.0"` -> **`"1.1.0"`**.
+- `versionCode` has been updated from `2` -> **`3`**, and `versionName` from `"1.1.0"` -> **`"1.2.0"`**.
 - Export your signed release `.aab` directly via **AI Studio Settings -> Generate AAB** (or `app/build/outputs/bundle/debug/app-debug.aab` for local debug bundle verification), then upload it to **Closed testing** / **Internal testing** in Google Play Console.
-- **Release Notes (`1.1.0`):**
+- **Release Notes (`1.2.0`):**
   ```text
   • Added in-app Privacy Policy, Data Safety disclosures, and app version info under the Guild tab.
-  • Synced app title and updated to v1.1.0 (build 2) for Google Play testing and release.
+  • Synced app title and updated to v1.2.0 (build 3) for Google Play testing and release.
   • Polished Active Assist Canvas, Queue Master pipeline, and Collect Summary breakdown.
   ```
